@@ -4,6 +4,7 @@
   <h1> Felipe, Fubá ou Fubazito. 👨🏾‍💻 </h1>
   <p>🏃 Buscando conhecer mais e mais todos os dias!</p>
   <p> Papai da Margoth e do Henrico S2</p>
+  <p> Marido da Nicoly S2</p>
 </div>
 
 ##
